@@ -6,4 +6,4 @@ With this guide, you'll be able to set up your Remote Control into your MagicMir
 
 This guide will always use the [latest](https://github.com/Jopyth/MMM-Remote-Control/releases) release available. We totally recommend you to use it, as we'll be adding features and correcting bugs between every version.
 
-If you run into any issues at all, you have at your disposal the [Issue Report](https://github.com/Jopyth/MMM-Remote-Control/issues) on GitHub, where you can ask as many questions you have, and our community might help you out.
+If you run into any issues at all, you have at your disposal the [Issue Report](https://github.com/Jopyth/MMM-Remote-Control/issues) on GitHub, where you can ask everything you need to know about Remote Control.
