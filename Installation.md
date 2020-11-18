@@ -18,22 +18,12 @@ cd MMM-Remote-Control
 npm install
 ```
 
-2. Add the module to your `config/config.js` file. If you add a `position`, it will display the URL to the remote on the mirror.
+2. Add the module to your `config/config.js` file. To understand how to configure your Remote Control, you can go to [Configuration](https://github.com/Jopyth/MMM-Remote-Control/wiki/Configuration) wiki page
 ```js
 {
     module: 'MMM-Remote-Control',
-    // uncomment the following line to show the URL of the remote control on the mirror
-    // position: 'bottom_left',
-    // you can hide this module afterwards from the remote control itself
-    config: {
-        customCommand: {},  // Optional, See "Using Custom Commands" below
-        showModuleApiMenu: true, // Optional, Enable the Module Controls menu
-        secureEndpoints: true, // Optional, See API wiki for details
-        // uncomment any of the lines below if you're gonna use it
-        // customMenu: "custom_menu.json", // Optional, See "Custom Menu Items"
-        // apiKey: "", // Optional, See API wiki for details
-        // classes: {} // Optional, See "Custom Classes"
-    }
+    position: 'bottom_left',
+    config: {}
 },
 ```
 
