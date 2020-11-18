@@ -53,8 +53,6 @@ Use [this](https://forum.magicmirror.builders/topic/1326/ipwhitelist-howto) link
 
 4. Restart your Magic Mirror² (i.e. `pm2 restart MagicMirror`).
 
-5. Access the remote interface on [http://192.168.xxx.xxx:8080/remote.html](http://192.168.xxx.xxx:8080/remote.html) (replace with IP address of your MM).
-
 ### Download the source code
 This isn't the best way to get the repository, but it's the most compatible and most reliable.
 
