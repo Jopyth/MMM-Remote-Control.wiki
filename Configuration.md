@@ -10,7 +10,7 @@ So you download your Remote Control repository inside your module folder and ins
 ```
 ## Config
 ### Custom Commands
-Depending on your installation, some `shell` commands used by this module are not appropriate and can be overwritten by something that will work for you. To overwrite the commands, add a `customCommand` object to your config section. The following commands are supported:
+Depending on your installation, some `shell` commands used by this module are not appropriate and can be overwritten by something that will work for you. To overwrite the commands, add a `customCommand` object to your config section. You can also add and run your own commands with the API, see more info in [Custom Commands](https://github.com/Jopyth/MMM-Remote-Control/wiki/Custom-Commands). The following commands are supported:
 ```js
 config: {
     customCommand: {
@@ -51,7 +51,7 @@ config: {
 },
 ```
 ### Classes
-You probably wanna hide or show some modules at the same time, right? It's everything that we want this module for, of course. Well, now you can add as many classes as you like, and define whether they show themself, hide or toggle between the two stages!
+You probably wanna hide or show some modules at the same time, right? It's everything that we want this module for, of course. Well, now you can add as many classes as you like, and define whether they show themself, hide or toggle between the two stages! See [Classes](https://github.com/Jopyth/MMM-Remote-Control/wiki/Classes) for more info.
 ```js
 config: {
     classes: {
