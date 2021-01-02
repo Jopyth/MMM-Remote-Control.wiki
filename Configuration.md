@@ -14,7 +14,6 @@ Depending on your installation, some `shell` commands used by this module are no
 ```js
 config: {
     customCommand: {
-        pm2ProcessName: 'name of the process in pm2. Default: mm',
         shutdownCommand: 'shell command to shutdown your pc',
         rebootCommand: 'shell command to reboot your pc',
         monitorOnCommand: 'shell command to turn on your monitor',
@@ -66,6 +65,13 @@ config: {
             show: ["calendar"],
         },
     },
+},
+```
+### PM2 Process Name
+If you manage to install the pm2 but the process name of the MagicMirror it's other than `mm` by default, you can also change that using just one line inside the `config` file
+```js
+config: {
+        pm2ProcessName: 'name of the process in pm2',
 },
 ```
 ## Position
