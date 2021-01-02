@@ -14,6 +14,7 @@ Depending on your installation, some `shell` commands used by this module are no
 ```js
 config: {
     customCommand: {
+        pm2ProcessName: 'name of the process in pm2. Default: mm',
         shutdownCommand: 'shell command to shutdown your pc',
         rebootCommand: 'shell command to reboot your pc',
         monitorOnCommand: 'shell command to turn on your monitor',
