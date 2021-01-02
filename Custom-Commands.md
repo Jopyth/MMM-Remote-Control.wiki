@@ -9,6 +9,7 @@ There are a few commands that you can change in order to modify the functionalit
 ```js
 config: {
     customCommand: {
+        pm2ProcessName: 'name of the process in pm2. Default: mm',
         shutdownCommand: 'shell command to shutdown your pc',
         rebootCommand: 'shell command to reboot your pc',
         monitorOnCommand: 'shell command to turn on your monitor',
