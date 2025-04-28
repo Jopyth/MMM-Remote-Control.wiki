@@ -1,4 +1,3 @@
-# Classes
 Now with a few commands, you can hide, show or toggle the modules you want using just a single button.
 
 ```
