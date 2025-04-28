@@ -1,4 +1,3 @@
-# API
 This module implements since v2.0.0 a RESTful(-ish) API to control everything in your MagicMirror. With this implementation, you can use paths to modify the behavior of your mirror.
 
 ## Overview
