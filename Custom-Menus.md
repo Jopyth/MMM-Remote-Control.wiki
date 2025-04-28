@@ -1,4 +1,3 @@
-# Custom Menus
 With Remote Control, you have some handful option to choose and use. But that doesn't stop in what we add, you can add your own menu and create every button you need. In this section, we'll explain how you can create it, and what options you can use.
 
 ## Create your menu
