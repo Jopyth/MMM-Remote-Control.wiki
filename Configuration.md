@@ -1,4 +1,3 @@
-# Configuration
 So you download your Remote Control repository inside your module folder and install the dependencies. Now, we're explain what's every configuration that you can add inside your Remote Control configuration.
 
 ```js
