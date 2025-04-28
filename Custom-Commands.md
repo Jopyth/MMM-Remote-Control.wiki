@@ -1,4 +1,3 @@
-# Custom Commands
 Since 2.3.0, you can create your own custom commands to execute in your mirror RPi. Keep in mind that this is totally unsafe, so we're not taking any responsibility of what could happen to your installation or your computer.
 
 ## Create your Commands
